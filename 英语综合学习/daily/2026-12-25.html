@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dawn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>每日英语 · 2026-12-25 · 日常起居</title>
+<meta name="theme-color" content="#2563eb">
+<style>
+  :root {
+    --bg: #f5f7fb; --surface: #ffffff; --surface-2: #f8fafc;
+    --text: #1d2230; --muted: #6b7280; --line: #e5e8ef;
+    --accent: #2563eb; --soft: color-mix(in srgb, var(--accent) 10%, var(--surface));
+    --good: #15803d; --good-soft: #e8f6ee; --warn: #b45309;
+    --shadow: 0 6px 24px rgba(31, 45, 80, .07); --radius: 16px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Segoe UI", sans-serif;
+    font-size: 15px; line-height: 1.7; -webkit-font-smoothing: antialiased;
+  }
+  button { font: inherit; cursor: pointer; }
+  a { color: var(--accent); }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 32px 18px 72px; }
+  .eyebrow {
+    display: inline-block; font-size: 12px; font-weight: 600;
+    color: var(--accent); background: var(--soft); padding: 4px 11px;
+    border-radius: 999px; margin-bottom: 12px;
+  }
+  h1 { font-size: 30px; line-height: 1.25; margin: 0 0 8px; letter-spacing: -.02em; }
+  .lead { color: var(--muted); margin: 0 0 16px; }
+  .nav { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+  .btn {
+    display: inline-block; text-decoration: none; border: 1px solid var(--line);
+    border-radius: 10px; padding: 8px 14px; background: var(--surface); color: var(--text);
+    font-size: 14px; box-shadow: var(--shadow);
+  }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn.primary:hover { filter: brightness(1.08); color: #fff; }
+  .btn.small { padding: 4px 10px; font-size: 12px; box-shadow: none; }
+  .panel {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 20px 22px; margin-bottom: 18px; box-shadow: var(--shadow);
+  }
+  .panel h2 { font-size: 18px; margin: 0 0 4px; }
+  .panel .hint { color: var(--muted); font-size: 13px; margin: 0 0 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+  .word-card {
+    background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px;
+    padding: 14px 16px;
+  }
+  .word-top { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .word { font-size: 21px; font-weight: 700; letter-spacing: -.01em; }
+  .ipa { color: var(--muted); font-size: 13px; }
+  .pos { display: inline-block; font-size: 11px; color: var(--accent); background: var(--soft); border-radius: 6px; padding: 1px 6px; margin-right: 6px; }
+  .zh { font-size: 15px; font-weight: 600; margin: 6px 0 4px; }
+  .def { color: var(--muted); font-size: 13px; margin: 0 0 8px; }
+  .ex { font-size: 14px; margin: 6px 0 2px; }
+  .ex-zh { color: var(--muted); font-size: 13px; margin: 0 0 8px; }
+  .meta-line { font-size: 12px; color: var(--muted); border-top: 1px dashed var(--line); padding-top: 8px; margin: 6px 0 0; }
+  .meta-line b { color: var(--text); font-weight: 600; }
+  .sentence-box {
+    background: var(--soft); border-radius: 12px; padding: 16px 18px; margin-bottom: 14px;
+    font-size: 20px; font-weight: 600; color: var(--accent); display: flex;
+    justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;
+  }
+  .kv { margin: 8px 0; font-size: 14px; }
+  .kv b { color: var(--text); }
+  .passage {
+    background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px;
+    padding: 18px 20px; font-size: 16px; line-height: 1.9; margin-bottom: 14px;
+  }
+  .phrases { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .phrase { background: var(--good-soft); color: var(--good); border-radius: 8px; padding: 5px 10px; font-size: 13px; }
+  ol, ul { padding-left: 22px; margin: 8px 0; }
+  li { margin-bottom: 8px; }
+  .quiz { background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin-bottom: 10px; }
+  .quiz p { margin: 0 0 6px; font-weight: 600; }
+  .opts { display: flex; flex-wrap: wrap; gap: 12px; font-size: 14px; }
+  .answers { border-top: 1px solid var(--line); margin-top: 16px; padding-top: 14px; }
+  .answers h3 { font-size: 15px; margin: 0 0 8px; color: var(--good); }
+  .answers ol { margin-bottom: 0; }
+  footer { text-align: center; color: var(--muted); font-size: 12px; margin-top: 26px; }
+  @media (max-width: 560px) { .wrap { padding: 22px 12px 52px; } h1 { font-size: 24px; } .panel { padding: 16px 15px; } }
+</style>
+</head>
+<body data-day="2026-12-25" data-column="英语综合学习" data-topic="日常起居">
+<div class="wrap">
+  <span class="eyebrow">每日 07:00 自动更新 · 入门 A1–A2</span>
+  <header>
+    <h1>每日英语 · 2026-12-25</h1>
+    <p class="lead">今日主题：日常起居（My Morning） · 8 个高频基础词 + 地道表达 + 短文 + 自测</p>
+    <nav class="nav">
+      <a class="btn primary" href="2026-12-25-cards.html">今日单词卡片（点读 / 遗忘曲线） →</a>
+      <a class="btn" href="../index.html">返回栏目首页</a>
+    </nav>
+  </header>
+
+  <section class="panel" id="words">
+    <h2>一、8 词速览</h2>
+    <p class="hint">词汇限定中考 1600 词内；点击小喇叭可听单词或例句发音。</p>
+    <div class="grid">
+      <article class="word-card">
+        <div class="word-top"><span class="word">wake</span><span class="ipa">/weɪk/</span><button class="btn small" data-say="wake">朗读</button></div>
+        <div class="zh"><span class="pos">动词</span>醒来；唤醒</div>
+        <p class="def">从睡眠中醒来，也可指叫醒别人。</p>
+        <p class="ex">I wake up early and get out of bed. <button class="btn small" data-say="I wake up early and get out of bed.">读整句</button></p>
+        <p class="ex-zh">我醒得很早，然后起床。</p>
+        <p class="meta-line"><b>常见搭配：</b>wake up 醒来；wake up early 早早醒来；wake someone up 叫醒某人</p>
+        <p class="meta-line"><b>构词小提示：</b>来自古英语，原义与「清醒」有关；加上 up 后强调「从睡梦中起来」。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">early</span><span class="ipa">/ˈɜːli/</span><button class="btn small" data-say="early">朗读</button></div>
+        <div class="zh"><span class="pos">形容词 / 副词</span>早的；早地</div>
+        <p class="def">比平常时间更早，可修饰名词或动词。</p>
+        <p class="ex">My father goes to work very early every morning. <button class="btn small" data-say="My father goes to work very early every morning.">读整句</button></p>
+        <p class="ex-zh">我爸爸每天早上很早就去上班。</p>
+        <p class="meta-line"><b>常见搭配：</b>early morning 清晨；get up early 早起；an early bus 早班公交</p>
+        <p class="meta-line"><b>构词小提示：</b>由表示「早」的词根加后缀 -ly 构成，既能作形容词，也能作副词。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">brush</span><span class="ipa">/brʌʃ/</span><button class="btn small" data-say="brush">朗读</button></div>
+        <div class="zh"><span class="pos">动词 / 名词</span>刷；刷子</div>
+        <p class="def">用刷子清洁或整理；也指刷子、毛笔。</p>
+        <p class="ex">I brush my teeth after breakfast every morning. <button class="btn small" data-say="I brush my teeth after breakfast every morning.">读整句</button></p>
+        <p class="ex-zh">我每天早上早餐后刷牙。</p>
+        <p class="meta-line"><b>常见搭配：</b>brush my teeth 刷牙；brush my hair 梳头；toothbrush 牙刷</p>
+        <p class="meta-line"><b>词源小提示：</b>来自古法语与拉丁语，原指「小刷子」，后来也用作动词「刷」。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">wash</span><span class="ipa">/wɒʃ/</span><button class="btn small" data-say="wash">朗读</button></div>
+        <div class="zh"><span class="pos">动词</span>洗，洗涤</div>
+        <p class="def">用水把手、脸或物品洗干净。</p>
+        <p class="ex">She washes her hands before she eats lunch. <button class="btn small" data-say="She washes her hands before she eats lunch.">读整句</button></p>
+        <p class="ex-zh">她吃午饭前洗手。</p>
+        <p class="meta-line"><b>常见搭配：</b>wash my hands 洗手；wash my face 洗脸；wash the clothes 洗衣服</p>
+        <p class="meta-line"><b>词源小提示：</b>来自古英语，与「水」同源，本义就是「用水弄干净」。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">breakfast</span><span class="ipa">/ˈbrekfəst/</span><button class="btn small" data-say="breakfast">朗读</button></div>
+        <div class="zh"><span class="pos">名词</span>早餐</div>
+        <p class="def">早上吃的第一顿饭。</p>
+        <p class="ex">We have milk and bread for breakfast at seven. <button class="btn small" data-say="We have milk and bread for breakfast at seven.">读整句</button></p>
+        <p class="ex-zh">我们七点早餐喝牛奶、吃面包。</p>
+        <p class="meta-line"><b>常见搭配：</b>have breakfast 吃早餐；for breakfast 作为早餐；breakfast time 早餐时间</p>
+        <p class="meta-line"><b>构词小提示：</b>由 break（打破）与 fast（禁食）合成，意思是「打破一夜不吃东西的状态」。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">ready</span><span class="ipa">/ˈredi/</span><button class="btn small" data-say="ready">朗读</button></div>
+        <div class="zh"><span class="pos">形容词</span>准备好的；乐意的</div>
+        <p class="def">事情已做好，可以马上开始或出发。</p>
+        <p class="ex">Are you ready for school now? <button class="btn small" data-say="Are you ready for school now?">读整句</button></p>
+        <p class="ex-zh">你现在准备好去上学了吗？</p>
+        <p class="meta-line"><b>常见搭配：</b>be ready for 为……做好准备；get ready 做准备；I'm ready to go. 我准备好出发了。</p>
+        <p class="meta-line"><b>词源小提示：</b>来自古英语，原义是「已安排妥当」，后来专指「准备好」。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">leave</span><span class="ipa">/liːv/</span><button class="btn small" data-say="leave">朗读</button></div>
+        <div class="zh"><span class="pos">动词</span>离开；出发</div>
+        <p class="def">从某地走开，或动身去别处。</p>
+        <p class="ex">I leave home at seven and take the bus. <button class="btn small" data-say="I leave home at seven and take the bus.">读整句</button></p>
+        <p class="ex-zh">我七点离开家，然后坐公交车。</p>
+        <p class="meta-line"><b>常见搭配：</b>leave home 离开家；leave for school 动身去学校；leave at seven 七点出发</p>
+        <p class="meta-line"><b>词源小提示：</b>来自古英语，原义是「留下、剩下来」，后来引申出「离开」。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">tidy</span><span class="ipa">/ˈtaɪdi/</span><button class="btn small" data-say="tidy">朗读</button></div>
+        <div class="zh"><span class="pos">动词 / 形容词</span>整理；整洁的</div>
+        <p class="def">把东西摆放整齐；也形容干净整齐的。</p>
+        <p class="ex">I tidy my room before I go to bed. <button class="btn small" data-say="I tidy my room before I go to bed.">读整句</button></p>
+        <p class="ex-zh">我睡觉前整理自己的房间。</p>
+        <p class="meta-line"><b>常见搭配：</b>tidy my room 整理房间；a tidy desk 整洁的书桌；tidy up 收拾整齐</p>
+        <p class="meta-line"><b>词源小提示：</b>来自中古英语，原指「及时、合宜」，后用来形容「整齐、干净」。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="panel" id="daily-sentence">
+    <h2>二、每日一句</h2>
+    <p class="hint">地道口语，适合早晨出门前使用。</p>
+    <div class="sentence-box">
+      <span>I'm ready to go.</span>
+      <button class="btn small" data-say="I'm ready to go.">朗读整句</button>
+    </div>
+    <p class="kv"><b>中文翻译：</b>我准备好出发了。</p>
+    <p class="kv"><b>语法结构拆解（中文）：</b>I'm 是 I am 的缩写，由「主语 + be 动词」构成；ready 是形容词，作表语说明主语的状态；to go 是动词不定式，放在 ready 后面补充说明「准备好做哪件事」，合起来就是「处于可以出发的状态」。</p>
+    <p class="kv"><b>使用场景与语气：</b>穿好衣服、背起书包或收拾完东西时，对家人随口说一句，表示「我这边都弄好了，可以走了」。语气轻松自然、偏口语，中性又亲切；比「I can go」更强调「准备就绪」，比正式通知更随意，适合日常家庭对话。</p>
+  </section>
+
+  <section class="panel" id="passage">
+    <h2>三、短文阅读 · My Morning</h2>
+    <p class="hint">78 词 · 平均句长约 10 词 · 词汇均为高频基础词与今日新词</p>
+    <div class="passage" id="passageText">My morning starts at six thirty on school days. I wake up and get out of bed very early. First, I wash my face and hands with warm water. Then I brush my teeth and tidy my small room. My mother makes breakfast for us in the kitchen. We have milk, bread and eggs at the table. After breakfast, I am ready for school and say goodbye. I leave home at seven and take the bus to school. <button class="btn small" data-say="My morning starts at six thirty on school days. I wake up and get out of bed very early. First, I wash my face and hands with warm water. Then I brush my teeth and tidy my small room. My mother makes breakfast for us in the kitchen. We have milk, bread and eggs at the table. After breakfast, I am ready for school and say goodbye. I leave home at seven and take the bus to school.">朗读短文</button></div>
+    <p class="kv"><b>中文大意：</b>介绍「我」在上学日早晨的起居安排：六点半开始新的一天，早早醒来起床，先洗脸洗手，再刷牙、整理房间；妈妈在厨房做早餐，一家人围着桌子喝牛奶、吃面包和鸡蛋；早饭后准备好上学，七点离家坐公交车去学校。</p>
+    <p class="kv"><b>3 个重点短语：</b></p>
+    <div class="phrases">
+      <span class="phrase">wake up · 醒来</span>
+      <span class="phrase">get out of bed · 起床</span>
+      <span class="phrase">be ready for · 为……做好准备</span>
+    </div>
+  </section>
+
+  <section class="panel" id="study-tips">
+    <h2>四、5 分钟学习建议</h2>
+    <ul>
+      <li><b>第 1 分钟 · 听音跟读：</b>打开「今日单词卡片」，逐个点发音，跟着读两遍 wake / early / brush / wash / breakfast / ready / leave / tidy，注意 brush 和 wash 的尾音。</li>
+      <li><b>第 2 分钟 · 朗读短文：</b>点「朗读短文」先听一遍，再自己朗读两遍，读到今天 8 个词时稍微放慢，把「起床—洗漱—早餐—出门」的顺序记在脑子里。</li>
+      <li><b>第 3 分钟 · 造句输出：</b>用自己的早晨造 2 句话，例如「I wake up early.」和「I'm ready to go.」，大声说出来，比默看更能记住。</li>
+      <li><b>第 4–5 分钟 · 卡片自测：</b>先遮住中文回想词义，再在卡片页用「忘记 / 模糊 / 记住」评分；忘记的词会按遗忘曲线在 10 分钟后重新出现。</li>
+    </ul>
+  </section>
+
+  <section class="panel" id="quiz">
+    <h2>五、自测小题（3 题）</h2>
+    <p class="hint">先独立完成，再对照材料末尾的答案。首期无往期单词，题目综合今天的新词与基础词。</p>
+    <div class="quiz">
+      <p>1. 选词填空：I ______ up early and get out of bed.</p>
+      <div class="opts"><span>A. wash</span><span>B. wake</span><span>C. tidy</span></div>
+    </div>
+    <div class="quiz">
+      <p>2. 补全单词并写出中文：I am r______ for school now.（____________）</p>
+    </div>
+    <div class="quiz">
+      <p>3. 短语汉译英：「整理我的房间」→ ____________________</p>
+    </div>
+    <div class="answers">
+      <h3>自测答案（材料末尾）</h3>
+      <ol>
+        <li><b>B. wake</b> —— wake up 是固定搭配，意为「醒来」，和后面的 get out of bed「起床」衔接。</li>
+        <li><b>ready；准备好的</b> —— be ready for 意为「为……做好准备」，整句意思是「我现在准备好去上学了」。</li>
+        <li><b>tidy my room</b> —— tidy 作动词表示「整理」，my room 是「我的房间」；短文中原句为「I tidy my room before I go to bed.」。</li>
+      </ol>
+    </div>
+  </section>
+
+  <footer>
+    <p>词汇限定中考 1600 词内 · 入门 A1–A2 · 自包含页面，无外部依赖</p>
+    <p><a href="2026-12-25-cards.html">今日单词卡片</a> · <a href="../index.html">英语综合学习栏目首页</a></p>
+  </footer>
+</div>
+<script>
+function speak(text) {
+  if (!("speechSynthesis" in window)) return;
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = "en-US";
+  u.rate = 0.85;
+  window.speechSynthesis.speak(u);
+}
+document.addEventListener("click", function (e) {
+  const btn = e.target.closest("[data-say]");
+  if (btn) speak(btn.getAttribute("data-say"));
+});
+</script>
+</body>
+</html>
