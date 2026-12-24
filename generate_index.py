@@ -20,7 +20,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parent
-SKIP_DIRS = {".git", ".github", "node_modules"}
+SKIP_DIRS = {".git", ".github", "node_modules", "house"}
 
 SITE_TITLE = "hotsunu 的网站"
 SITE_DESC = "这是 hotsunu 的个人网站。下面列出了所有页面，点击即可打开。"
