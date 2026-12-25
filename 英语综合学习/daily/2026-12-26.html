@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dawn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>每日英语 · 2026-12-26 · 家庭</title>
+<meta name="theme-color" content="#2563eb">
+<style>
+  :root {
+    --bg: #f5f7fb; --surface: #ffffff; --surface-2: #f8fafc;
+    --text: #1d2230; --muted: #6b7280; --line: #e5e8ef;
+    --accent: #2563eb; --soft: color-mix(in srgb, var(--accent) 10%, var(--surface));
+    --good: #15803d; --good-soft: #e8f6ee; --warn: #b45309;
+    --shadow: 0 6px 24px rgba(31, 45, 80, .07); --radius: 16px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Segoe UI", sans-serif;
+    font-size: 15px; line-height: 1.7; -webkit-font-smoothing: antialiased;
+  }
+  button { font: inherit; cursor: pointer; }
+  a { color: var(--accent); }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 32px 18px 72px; }
+  .eyebrow {
+    display: inline-block; font-size: 12px; font-weight: 600;
+    color: var(--accent); background: var(--soft); padding: 4px 11px;
+    border-radius: 999px; margin-bottom: 12px;
+  }
+  h1 { font-size: 30px; line-height: 1.25; margin: 0 0 8px; letter-spacing: -.02em; }
+  .lead { color: var(--muted); margin: 0 0 16px; }
+  .nav { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+  .btn {
+    display: inline-block; text-decoration: none; border: 1px solid var(--line);
+    border-radius: 10px; padding: 8px 14px; background: var(--surface); color: var(--text);
+    font-size: 14px; box-shadow: var(--shadow);
+  }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn.primary:hover { filter: brightness(1.08); color: #fff; }
+  .btn.small { padding: 4px 10px; font-size: 12px; box-shadow: none; }
+  .panel {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 20px 22px; margin-bottom: 18px; box-shadow: var(--shadow);
+  }
+  .panel h2 { font-size: 18px; margin: 0 0 4px; }
+  .panel .hint { color: var(--muted); font-size: 13px; margin: 0 0 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+  .word-card {
+    background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px;
+    padding: 14px 16px;
+  }
+  .word-top { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .word { font-size: 21px; font-weight: 700; letter-spacing: -.01em; }
+  .ipa { color: var(--muted); font-size: 13px; }
+  .pos { display: inline-block; font-size: 11px; color: var(--accent); background: var(--soft); border-radius: 6px; padding: 1px 6px; margin-right: 6px; }
+  .zh { font-size: 15px; font-weight: 600; margin: 6px 0 4px; }
+  .def { color: var(--muted); font-size: 13px; margin: 0 0 8px; }
+  .ex { font-size: 14px; margin: 6px 0 2px; }
+  .ex-zh { color: var(--muted); font-size: 13px; margin: 0 0 8px; }
+  .meta-line { font-size: 12px; color: var(--muted); border-top: 1px dashed var(--line); padding-top: 8px; margin: 6px 0 0; }
+  .meta-line b { color: var(--text); font-weight: 600; }
+  .sentence-box {
+    background: var(--soft); border-radius: 12px; padding: 16px 18px; margin-bottom: 14px;
+    font-size: 20px; font-weight: 600; color: var(--accent); display: flex;
+    justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;
+  }
+  .kv { margin: 8px 0; font-size: 14px; }
+  .kv b { color: var(--text); }
+  .passage {
+    background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px;
+    padding: 18px 20px; font-size: 16px; line-height: 1.9; margin-bottom: 14px;
+  }
+  .phrases { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .phrase { background: var(--good-soft); color: var(--good); border-radius: 8px; padding: 5px 10px; font-size: 13px; }
+  ol, ul { padding-left: 22px; margin: 8px 0; }
+  li { margin-bottom: 8px; }
+  .quiz { background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin-bottom: 10px; }
+  .quiz p { margin: 0 0 6px; font-weight: 600; }
+  .opts { display: flex; flex-wrap: wrap; gap: 12px; font-size: 14px; }
+  .answers { border-top: 1px solid var(--line); margin-top: 16px; padding-top: 14px; }
+  .answers h3 { font-size: 15px; margin: 0 0 8px; color: var(--good); }
+  .answers ol { margin-bottom: 0; }
+  footer { text-align: center; color: var(--muted); font-size: 12px; margin-top: 26px; }
+  @media (max-width: 560px) { .wrap { padding: 22px 12px 52px; } h1 { font-size: 24px; } .panel { padding: 16px 15px; } }
+</style>
+</head>
+<body data-day="2026-12-26" data-column="英语综合学习" data-topic="家庭">
+<div class="wrap">
+  <span class="eyebrow">每日 07:00 自动更新 · 入门 A1–A2</span>
+  <header>
+    <h1>每日英语 · 2026-12-26</h1>
+    <p class="lead">今日主题：家庭（My Family） · 8 个高频基础词 + 地道表达 + 短文 + 自测</p>
+    <nav class="nav">
+      <a class="btn primary" href="2026-12-26-cards.html">今日单词卡片（点读 / 遗忘曲线） →</a>
+      <a class="btn" href="../index.html">返回栏目首页</a>
+    </nav>
+  </header>
+
+  <section class="panel" id="words">
+    <h2>一、8 词速览</h2>
+    <p class="hint">词汇限定中考 1600 词内；点击小喇叭可听单词或例句发音。</p>
+    <div class="grid">
+      <article class="word-card">
+        <div class="word-top"><span class="word">parent</span><span class="ipa">/ˈpeərənt/</span><button class="btn small" data-say="parent">朗读</button></div>
+        <div class="zh"><span class="pos">名词</span>父亲（或母亲）；家长</div>
+        <p class="def">指父亲或母亲一人；复数 parents 合起来就是「父母」。</p>
+        <p class="ex">My parents love me and help me every day. <button class="btn small" data-say="My parents love me and help me every day.">读整句</button></p>
+        <p class="ex-zh">我的父母爱我，每天都帮助我。</p>
+        <p class="meta-line"><b>常见搭配：</b>parents 父母；my parents 我的父母；help my parents 帮助父母</p>
+        <p class="meta-line"><b>词源小提示：</b>来自拉丁语，原义是「生养孩子的人」，后来固定指「父亲或母亲」。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">sister</span><span class="ipa">/ˈsɪstə(r)/</span><button class="btn small" data-say="sister">朗读</button></div>
+        <div class="zh"><span class="pos">名词</span>姐；妹</div>
+        <p class="def">与自己同父母的女性兄弟姐妹，不分年龄大小。</p>
+        <p class="ex">My sister helps me tidy my room before lunch. <button class="btn small" data-say="My sister helps me tidy my room before lunch.">读整句</button></p>
+        <p class="ex-zh">我的姐姐（妹妹）在午饭前帮我整理房间。</p>
+        <p class="meta-line"><b>常见搭配：</b>big sister 姐姐；little sister 妹妹；my sister 我的姐姐／妹妹</p>
+        <p class="meta-line"><b>词源小提示：</b>来自古英语，是英语里最古老的亲属称呼之一，千年间拼写变化不大。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">brother</span><span class="ipa">/ˈbrʌðə(r)/</span><button class="btn small" data-say="brother">朗读</button></div>
+        <div class="zh"><span class="pos">名词</span>兄；弟</div>
+        <p class="def">与自己同父母的男性兄弟姐妹，不分年龄大小。</p>
+        <p class="ex">My brother and I go to school together. <button class="btn small" data-say="My brother and I go to school together.">读整句</button></p>
+        <p class="ex-zh">我和哥哥（弟弟）一起上学。</p>
+        <p class="meta-line"><b>常见搭配：</b>big brother 哥哥；little brother 弟弟；my brother 我的哥哥／弟弟</p>
+        <p class="meta-line"><b>词源小提示：</b>来自古英语，和 sister 一样属于最基础的家庭成员词，注意 th 的轻读音。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">cook</span><span class="ipa">/kʊk/</span><button class="btn small" data-say="cook">朗读</button></div>
+        <div class="zh"><span class="pos">动词 / 名词</span>做饭，烹饪；厨师</div>
+        <p class="def">准备并加热食物；作名词时指做饭的人。</p>
+        <p class="ex">I cook with my father at home. <button class="btn small" data-say="I cook with my father at home.">读整句</button></p>
+        <p class="ex-zh">我在家和爸爸一起做饭。</p>
+        <p class="meta-line"><b>常见搭配：</b>cook dinner 做晚饭；cook with 和……一起做饭；cooker 炊具</p>
+        <p class="meta-line"><b>词源小提示：</b>来自拉丁语「烹煮」，加 -er 变成 cooker（炊具），加 -ed 变成 cooked（做熟的）。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">help</span><span class="ipa">/help/</span><button class="btn small" data-say="help">朗读</button></div>
+        <div class="zh"><span class="pos">动词 / 名词</span>帮助；帮忙</div>
+        <p class="def">给别人搭把手、提供支持，一起把事情做好。</p>
+        <p class="ex">Can you help me tidy my room? <button class="btn small" data-say="Can you help me tidy my room?">读整句</button></p>
+        <p class="ex-zh">你能帮我整理房间吗？</p>
+        <p class="meta-line"><b>常见搭配：</b>help me 帮我；help someone with ... 帮某人做……；ask for help 请求帮助</p>
+        <p class="meta-line"><b>词源小提示：</b>来自古英语，原义是「扶助、支援」，help 后面可直接接动词原形。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">together</span><span class="ipa">/təˈɡeðə(r)/</span><button class="btn small" data-say="together">朗读</button></div>
+        <div class="zh"><span class="pos">副词</span>一起，共同</div>
+        <p class="def">几个人在同一处，或在同一件事中共同行动。</p>
+        <p class="ex">We have breakfast together at home every morning. <button class="btn small" data-say="We have breakfast together at home every morning.">读整句</button></p>
+        <p class="ex-zh">我们每天早上在家一起吃早餐。</p>
+        <p class="meta-line"><b>常见搭配：</b>work together 一起做事；live together 一起生活；get together 聚一聚</p>
+        <p class="meta-line"><b>构词小提示：</b>由「向 + 聚集」两部分合成，字面义是「聚到一处」，常放在句末。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">love</span><span class="ipa">/lʌv/</span><button class="btn small" data-say="love">朗读</button></div>
+        <div class="zh"><span class="pos">动词 / 名词</span>爱；喜爱</div>
+        <p class="def">对家人、朋友或事物有很深的喜欢与关心。</p>
+        <p class="ex">I love my sister and my brother. <button class="btn small" data-say="I love my sister and my brother.">读整句</button></p>
+        <p class="ex-zh">我爱我的姐姐（妹妹）和哥哥（弟弟）。</p>
+        <p class="meta-line"><b>常见搭配：</b>love my family 爱我的家人；I love you. 我爱你；love to ... 喜欢做……</p>
+        <p class="meta-line"><b>词源小提示：</b>来自古英语，是表达情感最基础、最温暖的词之一，可作动词也可作名词。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">happy</span><span class="ipa">/ˈhæpi/</span><button class="btn small" data-say="happy">朗读</button></div>
+        <div class="zh"><span class="pos">形容词</span>快乐的；幸福的</div>
+        <p class="def">心里高兴、满足，常用来形容人或家庭生活。</p>
+        <p class="ex">We are happy to be together at home. <button class="btn small" data-say="We are happy to be together at home.">读整句</button></p>
+        <p class="ex-zh">我们很高兴能一起待在家里。</p>
+        <p class="meta-line"><b>常见搭配：</b>be happy 感到快乐；happy family 幸福的家庭；Happy birthday! 生日快乐！</p>
+        <p class="meta-line"><b>构词小提示：</b>由表示「好运、好事」的词根加形容词后缀 -y 构成，原义是「交好运的」，后指「快乐的」。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="panel" id="daily-sentence">
+    <h2>二、每日一句</h2>
+    <p class="hint">地道口语，适合邀请家人或同学一起动手做事。</p>
+    <div class="sentence-box">
+      <span>Let's do it together.</span>
+      <button class="btn small" data-say="Let's do it together.">朗读整句</button>
+    </div>
+    <p class="kv"><b>中文翻译：</b>我们一起做吧。</p>
+    <p class="kv"><b>语法结构拆解（中文）：</b>Let's 是 Let us 的缩写，用「let + 宾语 + 动词原形」构成提建议的祈使句；do it 是「做这件事」，it 代替前面刚提到的任务；together 是副词，放在句末说明「以一起的方式」完成这件事。</p>
+    <p class="kv"><b>使用场景与语气：</b>收拾房间、准备早餐或一起完成作业时，对家人、朋友说这句，表示「我来搭把手，咱们一起干」。语气主动、亲切，带商量和邀请的意味；比「你自己做吧」更体贴，比正式提议更随意自然。</p>
+  </section>
+
+  <section class="panel" id="passage">
+    <h2>三、短文阅读 · My Family</h2>
+    <p class="hint">76 词 · 平均句长约 8.4 词 · 词汇均为高频基础词与今日新词</p>
+    <div class="passage" id="passageText">My family is small but very happy. There are five people in my family. They are my parents, my sister, my brother and me. We wake up early and have breakfast together. My father makes bread and milk for us. My mother cooks with my sister in the kitchen. I help my brother tidy his room before lunch. In the evening, we sit together and talk about our day. I love my parents and my happy home. <button class="btn small" data-say="My family is small but very happy. There are five people in my family. They are my parents, my sister, my brother and me. We wake up early and have breakfast together. My father makes bread and milk for us. My mother cooks with my sister in the kitchen. I help my brother tidy his room before lunch. In the evening, we sit together and talk about our day. I love my parents and my happy home.">朗读短文</button></div>
+    <p class="kv"><b>中文大意：</b>介绍「我」的五口之家：家里有父母、姐姐（妹妹）、哥哥（弟弟）和「我」。一家人早早起床一起吃早餐，爸爸准备面包和牛奶，妈妈和姐姐在厨房做饭；午饭前「我」帮弟弟整理房间；傍晚大家坐在一起聊聊一天的事。「我」爱父母，也爱这个快乐的家。</p>
+    <p class="kv"><b>3 个重点短语：</b></p>
+    <div class="phrases">
+      <span class="phrase">wake up · 醒来</span>
+      <span class="phrase">help ... tidy ... · 帮……整理……</span>
+      <span class="phrase">talk about our day · 聊聊一天的事</span>
+    </div>
+  </section>
+
+  <section class="panel" id="study-tips">
+    <h2>四、5 分钟学习建议</h2>
+    <ul>
+      <li><b>第 1 分钟 · 听音跟读：</b>打开「今日单词卡片」，逐个点发音，跟读两遍 parent / sister / brother / cook / help / together / love / happy，注意 brother 的 th 与 together 的重音在第二音节。</li>
+      <li><b>第 2 分钟 · 朗读短文：</b>点「朗读短文」先听一遍，再自己朗读两遍；读到家庭成员和「一起做事」的句子时放慢语速，把「起床—早餐—做饭—整理—聊天」的画面记下来。</li>
+      <li><b>第 3 分钟 · 造句输出：</b>用今天的词说 2 句自己的家庭小句子，例如「I help my mother.」和「Let's do it together.」，出声说比默看更容易记住。</li>
+      <li><b>第 4–5 分钟 · 卡片自测与复习：</b>先遮住中文回想词义，再在卡片页用「忘记 / 模糊 / 记住」评分；顺带复习昨天的 wake / early / breakfast / tidy，把「早起吃早餐、整理房间」连起来说一遍。</li>
+    </ul>
+  </section>
+
+  <section class="panel" id="quiz">
+    <h2>五、自测小题（3 题）</h2>
+    <p class="hint">先独立完成，再对照材料末尾的答案；题目穿插了昨天学过的词。</p>
+    <div class="quiz">
+      <p>1. 选词填空：My mother ______ with my sister in the kitchen.</p>
+      <div class="opts"><span>A. cooks</span><span>B. washes</span><span>C. leaves</span></div>
+    </div>
+    <div class="quiz">
+      <p>2. 补全单词并写出中文：We have b______ together every morning.（____________）</p>
+    </div>
+    <div class="quiz">
+      <p>3. 短语汉译英：「帮我的哥哥整理房间」→ ____________________</p>
+    </div>
+    <div class="answers">
+      <h3>自测答案（材料末尾）</h3>
+      <ol>
+        <li><b>A. cooks</b> —— cook 作动词意为「做饭」，in the kitchen（在厨房）提示烹饪场景；washes（洗）和 leaves（离开）不合语意。</li>
+        <li><b>breakfast；早餐</b> —— 昨日已学词，have breakfast 意为「吃早餐」，整句是「我们每天早上一起吃早餐」。</li>
+        <li><b>help my brother tidy his room</b> —— help someone do something 表示「帮某人做某事」，tidy 也是昨日已学词；短文中原句为「I help my brother tidy his room before lunch.」。</li>
+      </ol>
+    </div>
+  </section>
+
+  <footer>
+    <p>词汇限定中考 1600 词内 · 入门 A1–A2 · 自包含页面，无外部依赖</p>
+    <p><a href="2026-12-26-cards.html">今日单词卡片</a> · <a href="../index.html">英语综合学习栏目首页</a></p>
+  </footer>
+</div>
+<script>
+function speak(text) {
+  if (!("speechSynthesis" in window)) return;
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = "en-US";
+  u.rate = 0.85;
+  window.speechSynthesis.speak(u);
+}
+document.addEventListener("click", function (e) {
+  const btn = e.target.closest("[data-say]");
+  if (btn) speak(btn.getAttribute("data-say"));
+});
+</script>
+</body>
+</html>
