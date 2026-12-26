@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dawn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>每日英语 · 2026-12-27 · 校园</title>
+<meta name="theme-color" content="#2563eb">
+<style>
+  :root {
+    --bg: #f5f7fb; --surface: #ffffff; --surface-2: #f8fafc;
+    --text: #1d2230; --muted: #6b7280; --line: #e5e8ef;
+    --accent: #2563eb; --soft: color-mix(in srgb, var(--accent) 10%, var(--surface));
+    --good: #15803d; --good-soft: #e8f6ee; --warn: #b45309;
+    --shadow: 0 6px 24px rgba(31, 45, 80, .07); --radius: 16px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Segoe UI", sans-serif;
+    font-size: 15px; line-height: 1.7; -webkit-font-smoothing: antialiased;
+  }
+  button { font: inherit; cursor: pointer; }
+  a { color: var(--accent); }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 32px 18px 72px; }
+  .eyebrow {
+    display: inline-block; font-size: 12px; font-weight: 600;
+    color: var(--accent); background: var(--soft); padding: 4px 11px;
+    border-radius: 999px; margin-bottom: 12px;
+  }
+  h1 { font-size: 30px; line-height: 1.25; margin: 0 0 8px; letter-spacing: -.02em; }
+  .lead { color: var(--muted); margin: 0 0 16px; }
+  .nav { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+  .btn {
+    display: inline-block; text-decoration: none; border: 1px solid var(--line);
+    border-radius: 10px; padding: 8px 14px; background: var(--surface); color: var(--text);
+    font-size: 14px; box-shadow: var(--shadow);
+  }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn.primary:hover { filter: brightness(1.08); color: #fff; }
+  .btn.small { padding: 4px 10px; font-size: 12px; box-shadow: none; }
+  .panel {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 20px 22px; margin-bottom: 18px; box-shadow: var(--shadow);
+  }
+  .panel h2 { font-size: 18px; margin: 0 0 4px; }
+  .panel .hint { color: var(--muted); font-size: 13px; margin: 0 0 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+  .word-card {
+    background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px;
+    padding: 14px 16px;
+  }
+  .word-top { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .word { font-size: 21px; font-weight: 700; letter-spacing: -.01em; }
+  .ipa { color: var(--muted); font-size: 13px; }
+  .pos { display: inline-block; font-size: 11px; color: var(--accent); background: var(--soft); border-radius: 6px; padding: 1px 6px; margin-right: 6px; }
+  .zh { font-size: 15px; font-weight: 600; margin: 6px 0 4px; }
+  .def { color: var(--muted); font-size: 13px; margin: 0 0 8px; }
+  .ex { font-size: 14px; margin: 6px 0 2px; }
+  .ex-zh { color: var(--muted); font-size: 13px; margin: 0 0 8px; }
+  .meta-line { font-size: 12px; color: var(--muted); border-top: 1px dashed var(--line); padding-top: 8px; margin: 6px 0 0; }
+  .meta-line b { color: var(--text); font-weight: 600; }
+  .sentence-box {
+    background: var(--soft); border-radius: 12px; padding: 16px 18px; margin-bottom: 14px;
+    font-size: 20px; font-weight: 600; color: var(--accent); display: flex;
+    justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;
+  }
+  .kv { margin: 8px 0; font-size: 14px; }
+  .kv b { color: var(--text); }
+  .passage {
+    background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px;
+    padding: 18px 20px; font-size: 16px; line-height: 1.9; margin-bottom: 14px;
+  }
+  .phrases { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .phrase { background: var(--good-soft); color: var(--good); border-radius: 8px; padding: 5px 10px; font-size: 13px; }
+  ol, ul { padding-left: 22px; margin: 8px 0; }
+  li { margin-bottom: 8px; }
+  .quiz { background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin-bottom: 10px; }
+  .quiz p { margin: 0 0 6px; font-weight: 600; }
+  .opts { display: flex; flex-wrap: wrap; gap: 12px; font-size: 14px; }
+  .answers { border-top: 1px solid var(--line); margin-top: 16px; padding-top: 14px; }
+  .answers h3 { font-size: 15px; margin: 0 0 8px; color: var(--good); }
+  .answers ol { margin-bottom: 0; }
+  footer { text-align: center; color: var(--muted); font-size: 12px; margin-top: 26px; }
+  @media (max-width: 560px) { .wrap { padding: 22px 12px 52px; } h1 { font-size: 24px; } .panel { padding: 16px 15px; } }
+</style>
+</head>
+<body data-day="2026-12-27" data-column="英语综合学习" data-topic="校园">
+<div class="wrap">
+  <span class="eyebrow">每日 07:00 自动更新 · 入门 A1–A2</span>
+  <header>
+    <h1>每日英语 · 2026-12-27</h1>
+    <p class="lead">今日主题：校园（My School Day） · 8 个高频基础词 + 地道表达 + 短文 + 自测</p>
+    <nav class="nav">
+      <a class="btn primary" href="2026-12-27-cards.html">今日单词卡片（点读 / 遗忘曲线） →</a>
+      <a class="btn" href="../index.html">返回栏目首页</a>
+    </nav>
+  </header>
+
+  <section class="panel" id="words">
+    <h2>一、8 词速览</h2>
+    <p class="hint">词汇限定中考 1600 词内；点击小喇叭可听单词或例句发音。</p>
+    <div class="grid">
+      <article class="word-card">
+        <div class="word-top"><span class="word">teacher</span><span class="ipa">/ˈtiːtʃə(r)/</span><button class="btn small" data-say="teacher">朗读</button></div>
+        <div class="zh"><span class="pos">名词</span>老师，教师</div>
+        <p class="def">在学校教课、帮助学生学习的人。</p>
+        <p class="ex">My teacher helps me with my lesson. <button class="btn small" data-say="My teacher helps me with my lesson.">读整句</button></p>
+        <p class="ex-zh">我的老师在我的功课上帮助我。</p>
+        <p class="meta-line"><b>常见搭配：</b>my teacher 我的老师；ask the teacher 问老师；thank the teacher 感谢老师</p>
+        <p class="meta-line"><b>构词小提示：</b>由动词 teach（教）加后缀 -er（表示「做这件事的人」）构成，字面义是「教书的人」。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">student</span><span class="ipa">/ˈstjuːdnt/</span><button class="btn small" data-say="student">朗读</button></div>
+        <div class="zh"><span class="pos">名词</span>学生</div>
+        <p class="def">在学校上课、学习的人。</p>
+        <p class="ex">I am a student at this school. <button class="btn small" data-say="I am a student at this school.">读整句</button></p>
+        <p class="ex-zh">我是这所学校的一名学生。</p>
+        <p class="meta-line"><b>常见搭配：</b>a good student 一名好学生；school student 在校学生；student card 学生证</p>
+        <p class="meta-line"><b>词源小提示：</b>来自拉丁语，原义是「专心学习的人」，和 study（学习）同源。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">classroom</span><span class="ipa">/ˈklɑːsruːm/</span><button class="btn small" data-say="classroom">朗读</button></div>
+        <div class="zh"><span class="pos">名词</span>教室</div>
+        <p class="def">在学校里上课用的房间。</p>
+        <p class="ex">We have our lesson in the classroom. <button class="btn small" data-say="We have our lesson in the classroom.">读整句</button></p>
+        <p class="ex-zh">我们在教室里上课。</p>
+        <p class="meta-line"><b>常见搭配：</b>in the classroom 在教室里；tidy classroom 整洁的教室；our classroom 我们的教室</p>
+        <p class="meta-line"><b>构词小提示：</b>由 class（班级、课）和 room（房间）两个词合成，字面义就是「上课的房间」。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">book</span><span class="ipa">/bʊk/</span><button class="btn small" data-say="book">朗读</button></div>
+        <div class="zh"><span class="pos">名词</span>书；本子</div>
+        <p class="def">装订成册、供阅读或书写的东西。</p>
+        <p class="ex">I have my book and my pencil today. <button class="btn small" data-say="I have my book and my pencil today.">读整句</button></p>
+        <p class="ex-zh">今天我带着我的书和我的铅笔。</p>
+        <p class="meta-line"><b>常见搭配：</b>read a book 读书；my book 我的书；school book 课本</p>
+        <p class="meta-line"><b>词源小提示：</b>来自古英语，最早指「书页、文字」，后来固定指装订好的书。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">pencil</span><span class="ipa">/ˈpensl/</span><button class="btn small" data-say="pencil">朗读</button></div>
+        <div class="zh"><span class="pos">名词</span>铅笔</div>
+        <p class="def">写字、画画用的细长文具，笔迹可以擦掉重写。</p>
+        <p class="ex">My pencil is ready for the lesson. <button class="btn small" data-say="My pencil is ready for the lesson.">读整句</button></p>
+        <p class="ex-zh">我的铅笔已经为上课准备好了。</p>
+        <p class="meta-line"><b>常见搭配：</b>a pencil 一支铅笔；write with a pencil 用铅笔写；pencil box 铅笔盒</p>
+        <p class="meta-line"><b>词源小提示：</b>来自拉丁语，原义与「细笔、小尾巴」有关，后来指石墨做的书写笔。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">lesson</span><span class="ipa">/ˈlesn/</span><button class="btn small" data-say="lesson">朗读</button></div>
+        <div class="zh"><span class="pos">名词</span>课；一节课</div>
+        <p class="def">老师带学生学习的一段固定时间，也指要学的内容。</p>
+        <p class="ex">We have one lesson in the morning. <button class="btn small" data-say="We have one lesson in the morning.">读整句</button></p>
+        <p class="ex-zh">我们上午有一节课。</p>
+        <p class="meta-line"><b>常见搭配：</b>have a lesson 上课；in the lesson 在课上；lesson time 上课时间</p>
+        <p class="meta-line"><b>词源小提示：</b>经古法语从拉丁语「读、念」演变而来，原指「读给学生听的一段内容」。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">question</span><span class="ipa">/ˈkwestʃən/</span><button class="btn small" data-say="question">朗读</button></div>
+        <div class="zh"><span class="pos">名词</span>问题；提问</div>
+        <p class="def">用来询问、需要回答的疑惑，上课时常向老师提出。</p>
+        <p class="ex">I have a question for my teacher. <button class="btn small" data-say="I have a question for my teacher.">读整句</button></p>
+        <p class="ex-zh">我有一个问题要问我的老师。</p>
+        <p class="meta-line"><b>常见搭配：</b>ask a question 提问题；answer a question 回答问题；a question for ... 要问……的问题</p>
+        <p class="meta-line"><b>词源小提示：</b>来自拉丁语，原义是「寻找、探求」，引申为「需要弄明白的疑问」。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">answer</span><span class="ipa">/ˈɑːnsə(r)/</span><button class="btn small" data-say="answer">朗读</button></div>
+        <div class="zh"><span class="pos">动词 / 名词</span>回答；答案</div>
+        <p class="def">作动词指对问题作出回应；作名词指对问题的回应或正确结果。</p>
+        <p class="ex">My teacher is happy with my answer. <button class="btn small" data-say="My teacher is happy with my answer.">读整句</button></p>
+        <p class="ex-zh">我的老师对我的回答很满意。</p>
+        <p class="meta-line"><b>常见搭配：</b>answer a question 回答问题；the right answer 正确答案；be happy with my answer 对我的回答满意</p>
+        <p class="meta-line"><b>词源小提示：</b>来自古英语，原义是「对着某人郑重回应」，后来专指「回答问题」。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="panel" id="daily-sentence">
+    <h2>二、每日一句</h2>
+    <p class="hint">课堂上向老师或同学请教时的礼貌问法，简单又地道。</p>
+    <div class="sentence-box">
+      <span>Can you help me with this question, please?</span>
+      <button class="btn small" data-say="Can you help me with this question, please?">朗读整句</button>
+    </div>
+    <p class="kv"><b>中文翻译：</b>请问你能帮我看看这个问题吗？</p>
+    <p class="kv"><b>语法结构拆解（中文）：</b>Can 是情态动词，放在主语 you 前面构成一般疑问句，表示「能不能」；help 用原形，后面接宾语 me；with 引出需要帮忙的具体事情，this question 指眼前这道题；please 放在句末并用逗号隔开，是英语里最自然的礼貌收尾。</p>
+    <p class="kv"><b>使用场景与语气：</b>上课遇到不会的题目、想请老师或同桌搭把手时用这句。语气客气、友好，带请求的意味；比直接说「Help me」礼貌得多，也不像正式求助那样拘谨，是校园里天天用得上的表达。</p>
+  </section>
+
+  <section class="panel" id="passage">
+    <h2>三、短文阅读 · My School Day</h2>
+    <p class="hint">79 词 · 8 句 · 平均句长约 9.9 词 · 词汇均为高频基础词与今日新词</p>
+    <div class="passage" id="passageText">I am a student, and my school day starts early. I wake up early and have breakfast at home. I leave for school with my sister every morning. My classroom is tidy, and my teacher is happy. We have a lesson in the classroom before lunch. I take my book and my pencil to school every day. I have a question for my teacher about this lesson. My teacher is happy with my answer, and I love my school. <button class="btn small" data-say="I am a student, and my school day starts early. I wake up early and have breakfast at home. I leave for school with my sister every morning. My classroom is tidy, and my teacher is happy. We have a lesson in the classroom before lunch. I take my book and my pencil to school every day. I have a question for my teacher about this lesson. My teacher is happy with my answer, and I love my school.">朗读短文</button></div>
+    <p class="kv"><b>中文大意：</b>「我」是一名学生，每天上学都很早：早早起床在家吃早餐，然后和姐姐（妹妹）一起出门去学校。教室很整洁，老师也很开心；午饭前我们在教室里上一节课。「我」每天带着书和铅笔上学，就这一节课向老师提了个问题，老师对「我」的回答很满意。「我」爱自己的学校。</p>
+    <p class="kv"><b>3 个重点短语：</b></p>
+    <div class="phrases">
+      <span class="phrase">leave for school · 出门去上学</span>
+      <span class="phrase">have a lesson · 上一节课</span>
+      <span class="phrase">be happy with ... · 对……感到满意</span>
+    </div>
+  </section>
+
+  <section class="panel" id="study-tips">
+    <h2>四、5 分钟学习建议</h2>
+    <ul>
+      <li><b>第 1 分钟 · 听音跟读：</b>打开「今日单词卡片」，逐个点发音，跟读两遍 teacher / student / classroom / book / pencil / lesson / question / answer，注意 teacher 和 answer 的重音都在第一个音节，question 的 qu 发 /kw/。</li>
+      <li><b>第 2 分钟 · 朗读短文：</b>点「朗读短文」先听一遍，再自己朗读两遍；按「起床—早餐—出门—上课—提问—回答」的顺序在脑中过一遍画面，把 classroom 和 lesson 连着读顺。</li>
+      <li><b>第 3 分钟 · 造句输出：</b>用今天的词说出 2 句自己的校园小句子，例如「I have a question for my teacher.」和「My pencil is ready for the lesson.」，出声说比默看更容易记住。</li>
+      <li><b>第 4–5 分钟 · 卡片自测与复习：</b>先遮住中文回想词义，再在卡片页用「忘记 / 模糊 / 记住」评分；顺带复习前两天学过的 wake / early / breakfast / tidy / happy，把「早起吃早餐、整洁的教室」连起来说一遍。</li>
+    </ul>
+  </section>
+
+  <section class="panel" id="quiz">
+    <h2>五、自测小题（3 题）</h2>
+    <p class="hint">先独立完成，再对照材料末尾的答案；题目穿插了前几天学过的词。</p>
+    <div class="quiz">
+      <p>1. 选词填空：My teacher is happy with my ______.</p>
+      <div class="opts"><span>A. answer</span><span>B. wash</span><span>C. cook</span></div>
+    </div>
+    <div class="quiz">
+      <p>2. 补全单词并写出中文：My classroom is ______, and I love my school.（____________）</p>
+    </div>
+    <div class="quiz">
+      <p>3. 短语汉译英：「每天出门去上学」→ ____________________</p>
+    </div>
+    <div class="answers">
+      <h3>自测答案（材料末尾）</h3>
+      <ol>
+        <li><b>A. answer</b> —— be happy with ... 意为「对……感到满意」，teacher（老师）提示应填「回答、答案」；wash（洗）和 cook（做饭）分别是前两天已学词，放在这里不合语意。</li>
+        <li><b>tidy；整洁的</b> —— 首日已学词，形容教室干净整齐；整句是「我的教室很整洁，而且我爱我的学校」。</li>
+        <li><b>leave for school every day</b> —— leave for ... 表示「动身去……」，leave 是首日已学词，school 在昨日的例句与短文中已出现；短文中原句为「I leave for school with my sister every morning.」。</li>
+      </ol>
+    </div>
+  </section>
+
+  <footer>
+    <p>词汇限定中考 1600 词内 · 入门 A1–A2 · 自包含页面，无外部依赖</p>
+    <p><a href="2026-12-27-cards.html">今日单词卡片</a> · <a href="../index.html">英语综合学习栏目首页</a></p>
+  </footer>
+</div>
+<script>
+function speak(text) {
+  if (!("speechSynthesis" in window)) return;
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = "en-US";
+  u.rate = 0.85;
+  window.speechSynthesis.speak(u);
+}
+document.addEventListener("click", function (e) {
+  const btn = e.target.closest("[data-say]");
+  if (btn) speak(btn.getAttribute("data-say"));
+});
+</script>
+</body>
+</html>
