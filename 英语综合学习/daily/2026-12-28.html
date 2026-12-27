@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dawn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>每日英语 · 2026-12-28 · 食物</title>
+<meta name="theme-color" content="#2563eb">
+<style>
+  :root {
+    --bg: #f5f7fb; --surface: #ffffff; --surface-2: #f8fafc;
+    --text: #1d2230; --muted: #6b7280; --line: #e5e8ef;
+    --accent: #2563eb; --soft: color-mix(in srgb, var(--accent) 10%, var(--surface));
+    --good: #15803d; --good-soft: #e8f6ee; --warn: #b45309;
+    --shadow: 0 6px 24px rgba(31, 45, 80, .07); --radius: 16px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Segoe UI", sans-serif;
+    font-size: 15px; line-height: 1.7; -webkit-font-smoothing: antialiased;
+  }
+  button { font: inherit; cursor: pointer; }
+  a { color: var(--accent); }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 32px 18px 72px; }
+  .eyebrow {
+    display: inline-block; font-size: 12px; font-weight: 600;
+    color: var(--accent); background: var(--soft); padding: 4px 11px;
+    border-radius: 999px; margin-bottom: 12px;
+  }
+  h1 { font-size: 30px; line-height: 1.25; margin: 0 0 8px; letter-spacing: -.02em; }
+  .lead { color: var(--muted); margin: 0 0 16px; }
+  .nav { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+  .btn {
+    display: inline-block; text-decoration: none; border: 1px solid var(--line);
+    border-radius: 10px; padding: 8px 14px; background: var(--surface); color: var(--text);
+    font-size: 14px; box-shadow: var(--shadow);
+  }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn.primary:hover { filter: brightness(1.08); color: #fff; }
+  .btn.small { padding: 4px 10px; font-size: 12px; box-shadow: none; }
+  .panel {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 20px 22px; margin-bottom: 18px; box-shadow: var(--shadow);
+  }
+  .panel h2 { font-size: 18px; margin: 0 0 4px; }
+  .panel .hint { color: var(--muted); font-size: 13px; margin: 0 0 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+  .word-card {
+    background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px;
+    padding: 14px 16px;
+  }
+  .word-top { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .word { font-size: 21px; font-weight: 700; letter-spacing: -.01em; }
+  .ipa { color: var(--muted); font-size: 13px; }
+  .pos { display: inline-block; font-size: 11px; color: var(--accent); background: var(--soft); border-radius: 6px; padding: 1px 6px; margin-right: 6px; }
+  .zh { font-size: 15px; font-weight: 600; margin: 6px 0 4px; }
+  .def { color: var(--muted); font-size: 13px; margin: 0 0 8px; }
+  .ex { font-size: 14px; margin: 6px 0 2px; }
+  .ex-zh { color: var(--muted); font-size: 13px; margin: 0 0 8px; }
+  .meta-line { font-size: 12px; color: var(--muted); border-top: 1px dashed var(--line); padding-top: 8px; margin: 6px 0 0; }
+  .meta-line b { color: var(--text); font-weight: 600; }
+  .sentence-box {
+    background: var(--soft); border-radius: 12px; padding: 16px 18px; margin-bottom: 14px;
+    font-size: 20px; font-weight: 600; color: var(--accent); display: flex;
+    justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;
+  }
+  .kv { margin: 8px 0; font-size: 14px; }
+  .kv b { color: var(--text); }
+  .passage {
+    background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px;
+    padding: 18px 20px; font-size: 16px; line-height: 1.9; margin-bottom: 14px;
+  }
+  .phrases { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .phrase { background: var(--good-soft); color: var(--good); border-radius: 8px; padding: 5px 10px; font-size: 13px; }
+  ol, ul { padding-left: 22px; margin: 8px 0; }
+  li { margin-bottom: 8px; }
+  .quiz { background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin-bottom: 10px; }
+  .quiz p { margin: 0 0 6px; font-weight: 600; }
+  .opts { display: flex; flex-wrap: wrap; gap: 12px; font-size: 14px; }
+  .answers { border-top: 1px solid var(--line); margin-top: 16px; padding-top: 14px; }
+  .answers h3 { font-size: 15px; margin: 0 0 8px; color: var(--good); }
+  .answers ol { margin-bottom: 0; }
+  footer { text-align: center; color: var(--muted); font-size: 12px; margin-top: 26px; }
+  @media (max-width: 560px) { .wrap { padding: 22px 12px 52px; } h1 { font-size: 24px; } .panel { padding: 16px 15px; } }
+</style>
+</head>
+<body data-day="2026-12-28" data-column="英语综合学习" data-topic="食物">
+<div class="wrap">
+  <span class="eyebrow">每日 07:00 自动更新 · 入门 A1–A2</span>
+  <header>
+    <h1>每日英语 · 2026-12-28</h1>
+    <p class="lead">今日主题：食物（My Lunch） · 8 个高频基础词 + 地道表达 + 短文 + 自测</p>
+    <nav class="nav">
+      <a class="btn primary" href="2026-12-28-cards.html">今日单词卡片（点读 / 遗忘曲线） →</a>
+      <a class="btn" href="../index.html">返回栏目首页</a>
+    </nav>
+  </header>
+
+  <section class="panel" id="words">
+    <h2>一、8 词速览</h2>
+    <p class="hint">词汇限定中考 1600 词内；点击小喇叭可听单词或例句发音。</p>
+    <div class="grid">
+      <article class="word-card">
+        <div class="word-top"><span class="word">rice</span><span class="ipa">/raɪs/</span><button class="btn small" data-say="rice">朗读</button></div>
+        <div class="zh"><span class="pos">名词</span>米饭；大米</div>
+        <p class="def">煮熟后当主食吃的米粒，也指没有煮的大米。</p>
+        <p class="ex">I have rice and eggs for lunch. <button class="btn small" data-say="I have rice and eggs for lunch.">读整句</button></p>
+        <p class="ex-zh">我午餐吃米饭和鸡蛋。</p>
+        <p class="meta-line"><b>常见搭配：</b>a bowl of rice 一碗米饭；rice and eggs 米饭配鸡蛋；have rice for lunch 午餐吃米饭</p>
+        <p class="meta-line"><b>词源小提示：</b>经古法语、拉丁语来自希腊语 oryza，原义就是「稻米」，词形沿用至今。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">bread</span><span class="ipa">/bred/</span><button class="btn small" data-say="bread">朗读</button></div>
+        <div class="zh"><span class="pos">名词</span>面包</div>
+        <p class="def">用面粉和水烤成的常见主食，常配早餐吃。</p>
+        <p class="ex">I eat bread and drink milk in the morning. <button class="btn small" data-say="I eat bread and drink milk in the morning.">读整句</button></p>
+        <p class="ex-zh">我早上吃面包、喝牛奶。</p>
+        <p class="meta-line"><b>常见搭配：</b>a piece of bread 一片面包；bread and milk 面包配牛奶；eat bread 吃面包</p>
+        <p class="meta-line"><b>词源小提示：</b>来自古英语 brēad，最早指「一小块、碎屑」，后来专指烤好的面包。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">milk</span><span class="ipa">/mɪlk/</span><button class="btn small" data-say="milk">朗读</button></div>
+        <div class="zh"><span class="pos">名词</span>牛奶</div>
+        <p class="def">母牛等动物产出的白色饮品，常配早餐喝。</p>
+        <p class="ex">My sister drinks a cup of milk every morning. <button class="btn small" data-say="My sister drinks a cup of milk every morning.">读整句</button></p>
+        <p class="ex-zh">我姐姐每天早上喝一杯牛奶。</p>
+        <p class="meta-line"><b>常见搭配：</b>a cup of milk 一杯牛奶；drink milk 喝牛奶；cold milk 冷牛奶</p>
+        <p class="meta-line"><b>词源小提示：</b>来自古英语 milc，与德语 Milch 同源，是英语里最古老的日常词之一。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">egg</span><span class="ipa">/eɡ/</span><button class="btn small" data-say="egg">朗读</button></div>
+        <div class="zh"><span class="pos">名词</span>鸡蛋；蛋</div>
+        <p class="def">母鸡下的椭圆形食物，常煮着吃或用来做菜。</p>
+        <p class="ex">We have one egg and some bread for breakfast. <button class="btn small" data-say="We have one egg and some bread for breakfast.">读整句</button></p>
+        <p class="ex-zh">我们早餐吃一个鸡蛋和一些面包。</p>
+        <p class="meta-line"><b>常见搭配：</b>an egg 一个鸡蛋；one egg 一个鸡蛋；eggs for breakfast 早餐吃鸡蛋</p>
+        <p class="meta-line"><b>词源小提示：</b>来自古英语 ǣg，最初泛指「鸟蛋」，后来也常用来特指鸡蛋。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">apple</span><span class="ipa">/ˈæpl/</span><button class="btn small" data-say="apple">朗读</button></div>
+        <div class="zh"><span class="pos">名词</span>苹果</div>
+        <p class="def">一种圆形、皮或红或绿、味道甜脆的常见水果。</p>
+        <p class="ex">I eat an apple after lunch every day. <button class="btn small" data-say="I eat an apple after lunch every day.">读整句</button></p>
+        <p class="ex-zh">我每天午饭后吃一个苹果。</p>
+        <p class="meta-line"><b>常见搭配：</b>an apple 一个苹果；a red apple 一个红苹果；apple juice 苹果汁</p>
+        <p class="meta-line"><b>词源小提示：</b>来自古英语 æppel，原义泛指「果实、水果」，后来才固定指苹果。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">water</span><span class="ipa">/ˈwɔːtə(r)/</span><button class="btn small" data-say="water">朗读</button></div>
+        <div class="zh"><span class="pos">名词</span>水</div>
+        <p class="def">无色无味的液体，解渴、做饭和洗漱都要用到。</p>
+        <p class="ex">Please give me a glass of water. <button class="btn small" data-say="Please give me a glass of water.">读整句</button></p>
+        <p class="ex-zh">请给我一杯水。</p>
+        <p class="meta-line"><b>常见搭配：</b>a glass of water 一杯水；drink water 喝水；cold water 冷水</p>
+        <p class="meta-line"><b>词源小提示：</b>来自古英语 wæter，与德语 Wasser 同源，属于最基础的英语词之一。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">lunch</span><span class="ipa">/lʌntʃ/</span><button class="btn small" data-say="lunch">朗读</button></div>
+        <div class="zh"><span class="pos">名词</span>午餐</div>
+        <p class="def">中午吃的一餐，常包括米饭、面包、鸡蛋和水果。</p>
+        <p class="ex">I have lunch at school with my friend. <button class="btn small" data-say="I have lunch at school with my friend.">读整句</button></p>
+        <p class="ex-zh">我和朋友在学校吃午餐。</p>
+        <p class="meta-line"><b>常见搭配：</b>have lunch 吃午餐；lunch time 午餐时间；for lunch 作为午餐</p>
+        <p class="meta-line"><b>词源小提示：</b>由旧时方言 lump（一大块食物）缩短而来，原指中午随手吃的一块食物，后来成了「午餐」的固定说法。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">delicious</span><span class="ipa">/dɪˈlɪʃəs/</span><button class="btn small" data-say="delicious">朗读</button></div>
+        <div class="zh"><span class="pos">形容词</span>美味的，好吃的</div>
+        <p class="def">尝起来味道很好、让人还想再吃。</p>
+        <p class="ex">This bread is delicious, and I love it. <button class="btn small" data-say="This bread is delicious, and I love it.">读整句</button></p>
+        <p class="ex-zh">这面包很好吃，我很喜欢。</p>
+        <p class="meta-line"><b>常见搭配：</b>delicious food 美味的食物；very delicious 非常好吃；taste delicious 尝起来很美味</p>
+        <p class="meta-line"><b>词源小提示：</b>经古法语来自拉丁语 deliciosus（令人愉快的），与 delight（喜悦）同源。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="panel" id="daily-sentence">
+    <h2>二、每日一句</h2>
+    <p class="hint">饭桌上请家人或客人再添一点食物时的礼貌问法，自然又贴心。</p>
+    <div class="sentence-box">
+      <span>Would you like some more rice?</span>
+      <button class="btn small" data-say="Would you like some more rice?">朗读整句</button>
+    </div>
+    <p class="kv"><b>中文翻译：</b>你还要再来点米饭吗？</p>
+    <p class="kv"><b>语法结构拆解（中文）：</b>Would 是 will 的过去式形式，但放在 would like 里并不表示过去，而是把「想要」说得委婉客气；主语 you 后面接动词原形 like；some more 合起来表示「再来一些」，其中 some 用于期待对方肯定回答的礼貌问句，比 any 更自然；more 放在名词 rice 前修饰数量， rice 用单数且不加冠词，因为指的是不分个数的一碗米饭。</p>
+    <p class="kv"><b>使用场景与语气：</b>在家吃饭或招待朋友时，想请对方再添一点米饭、面包或汤，就用这句。语气周到、不给人压力，比直接说「Do you want more rice?」更客气，也不显得生硬。对方可以答「Yes, please.」（好的，谢谢）或「No, thank you.」（不用了，谢谢）。把 rice 换成 bread 或 milk，同样适用。</p>
+  </section>
+
+  <section class="panel" id="passage">
+    <h2>三、短文阅读 · My Lunch</h2>
+    <p class="hint">72 词 · 8 句 · 平均句长约 9.0 词 · 几乎全部为已学基础词与今日新词</p>
+    <div class="passage" id="passageText">It is lunch time, and my mother cooks in the kitchen. She makes rice and eggs for us. My father and I have bread and milk at the table. We have water and an apple after lunch. My sister helps our mother, and we eat together. This lunch is delicious, and we are very happy. Then I take my book and pencil to school. I answer my teacher's question in the classroom. <button class="btn small" data-say="It is lunch time, and my mother cooks in the kitchen. She makes rice and eggs for us. My father and I have bread and milk at the table. We have water and an apple after lunch. My sister helps our mother, and we eat together. This lunch is delicious, and we are very happy. Then I take my book and pencil to school. I answer my teacher's question in the classroom.">朗读短文</button></div>
+    <p class="kv"><b>中文大意：</b>午饭时间到了，「我」妈妈在厨房做饭，做了米饭和鸡蛋；爸爸和「我」在餐桌旁吃面包、喝牛奶，午饭后还喝了水、吃了一个苹果。姐姐帮妈妈干活，一家人一起吃饭，这顿午餐既好吃又让人开心。饭后「我」带着书和铅笔去上学，在教室里回答了老师的问题。</p>
+    <p class="kv"><b>3 个重点短语：</b></p>
+    <div class="phrases">
+      <span class="phrase">at the table · 在餐桌旁</span>
+      <span class="phrase">after lunch · 午饭后</span>
+      <span class="phrase">eat together · 一起吃饭</span>
+    </div>
+  </section>
+
+  <section class="panel" id="study-tips">
+    <h2>四、5 分钟学习建议</h2>
+    <ul>
+      <li><b>第 1 分钟 · 听音跟读：</b>打开「今日单词卡片」，逐个点发音，跟读两遍 rice / bread / milk / egg / apple / water / lunch / delicious；注意 bread 的 ea 发 /e/，water 的第一个音节是 /ˈwɔː/，delicious 的重音在中间第二个音节。</li>
+      <li><b>第 2 分钟 · 朗读短文：</b>点「朗读短文」先听一遍，再自己朗读两遍；按「做饭—餐桌—饭后水果—一起吃饭—回学校」的顺序在脑中过画面，把「have bread and milk」「eat together」连着读顺。</li>
+      <li><b>第 3 分钟 · 造句输出：</b>用今天的词大声说 2 句自己的话，例如「I have rice and eggs for lunch.」和「I eat an apple after lunch.」，再练一遍饭桌问句「Would you like some more rice?」，注意句尾语调轻轻上扬。</li>
+      <li><b>第 4–5 分钟 · 卡片自测与复习：</b>先遮住中文回想词义，再在卡片页用「忘记 / 模糊 / 记住」评分；顺带复习前几天学过的 breakfast / cook / sister / together / teacher / question / answer，把「早餐吃面包牛奶、午餐一起吃饭、到校回答问题」连起来复述一遍。</li>
+    </ul>
+  </section>
+
+  <section class="panel" id="quiz">
+    <h2>五、自测小题（3 题）</h2>
+    <p class="hint">先独立完成，再对照材料末尾的答案；题目穿插了前几天学过的词。</p>
+    <div class="quiz">
+      <p>1. 选词填空：Would you like some more ______?</p>
+      <div class="opts"><span>A. rice</span><span>B. brush</span><span>C. classroom</span></div>
+    </div>
+    <div class="quiz">
+      <p>2. 补全单词并写出中文：My sister helps our mother, and we eat ______（一起）. （____________）</p>
+    </div>
+    <div class="quiz">
+      <p>3. 短语汉译英：「午饭后吃一个苹果」→ ____________________</p>
+    </div>
+    <div class="answers">
+      <h3>自测答案（材料末尾）</h3>
+      <ol>
+        <li><b>A. rice</b> —— some more 后要接食物名词，rice（米饭）符合饭桌添饭的语境；brush（刷，首日已学词）和 classroom（教室，第 3 天已学词）放在这里不合语意。</li>
+        <li><b>together；一起</b> —— 第 2 天已学词，eat together 意为「一起吃饭」；整句是「我姐姐（妹妹）帮妈妈，我们一起吃饭」。</li>
+        <li><b>eat an apple after lunch</b> —— apple 是今日新词，an 用在元音音素开头前，after lunch 是短文中的重点短语「午饭后」；放进句子可说「I eat an apple after lunch.」。</li>
+      </ol>
+    </div>
+  </section>
+
+  <footer>
+    <p>词汇限定中考 1600 词内 · 入门 A1–A2 · 自包含页面，无外部依赖</p>
+    <p><a href="2026-12-28-cards.html">今日单词卡片</a> · <a href="../index.html">英语综合学习栏目首页</a></p>
+  </footer>
+</div>
+<script>
+function speak(text) {
+  if (!("speechSynthesis" in window)) return;
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = "en-US";
+  u.rate = 0.85;
+  window.speechSynthesis.speak(u);
+}
+document.addEventListener("click", function (e) {
+  const btn = e.target.closest("[data-say]");
+  if (btn) speak(btn.getAttribute("data-say"));
+});
+</script>
+</body>
+</html>
