@@ -83,5 +83,22 @@
       "walk",
       "near"
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "title": "每日英语 · 2026-12-30",
+    "summary": "天气：认识晴天、风雨与冷暖，学会问天气「What's the weather like today?」",
+    "page": "2026-12-30.html",
+    "cards": "2026-12-30-cards.html",
+    "words": [
+      "weather",
+      "sunny",
+      "rain",
+      "wind",
+      "cloud",
+      "cold",
+      "warm",
+      "snow"
+    ]
   }
 ]
