@@ -100,5 +100,22 @@
       "warm",
       "snow"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "title": "每日英语 · 2026-12-31",
+    "summary": "爱好：认识游泳、唱歌、跳舞、绘画和国际象棋，学会礼貌邀请「Would you like to play chess with me?」",
+    "page": "2026-12-31.html",
+    "cards": "2026-12-31-cards.html",
+    "words": [
+      "hobby",
+      "swim",
+      "sing",
+      "dance",
+      "draw",
+      "play",
+      "chess",
+      "enjoy"
+    ]
   }
 ]

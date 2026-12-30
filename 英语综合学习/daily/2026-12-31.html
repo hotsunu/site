@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dawn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>每日英语 · 2026-12-31 · 爱好</title>
+<meta name="theme-color" content="#2563eb">
+<style>
+  :root {
+    --bg: #f5f7fb; --surface: #ffffff; --surface-2: #f8fafc;
+    --text: #1d2230; --muted: #6b7280; --line: #e5e8ef;
+    --accent: #2563eb; --soft: color-mix(in srgb, var(--accent) 10%, var(--surface));
+    --good: #15803d; --good-soft: #e8f6ee; --warn: #b45309;
+    --shadow: 0 6px 24px rgba(31, 45, 80, .07); --radius: 16px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Segoe UI", sans-serif;
+    font-size: 15px; line-height: 1.7; -webkit-font-smoothing: antialiased;
+  }
+  button { font: inherit; cursor: pointer; }
+  a { color: var(--accent); }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 32px 18px 72px; }
+  .eyebrow {
+    display: inline-block; font-size: 12px; font-weight: 600;
+    color: var(--accent); background: var(--soft); padding: 4px 11px;
+    border-radius: 999px; margin-bottom: 12px;
+  }
+  h1 { font-size: 30px; line-height: 1.25; margin: 0 0 8px; letter-spacing: -.02em; }
+  .lead { color: var(--muted); margin: 0 0 16px; }
+  .nav { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+  .btn {
+    display: inline-block; text-decoration: none; border: 1px solid var(--line);
+    border-radius: 10px; padding: 8px 14px; background: var(--surface); color: var(--text);
+    font-size: 14px; box-shadow: var(--shadow);
+  }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn.primary:hover { filter: brightness(1.08); color: #fff; }
+  .btn.small { padding: 4px 10px; font-size: 12px; box-shadow: none; }
+  .panel {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 20px 22px; margin-bottom: 18px; box-shadow: var(--shadow);
+  }
+  .panel h2 { font-size: 18px; margin: 0 0 4px; }
+  .panel .hint { color: var(--muted); font-size: 13px; margin: 0 0 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+  .word-card {
+    background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px;
+    padding: 14px 16px;
+  }
+  .word-top { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .word { font-size: 21px; font-weight: 700; letter-spacing: -.01em; }
+  .ipa { color: var(--muted); font-size: 13px; }
+  .pos { display: inline-block; font-size: 11px; color: var(--accent); background: var(--soft); border-radius: 6px; padding: 1px 6px; margin-right: 6px; }
+  .zh { font-size: 15px; font-weight: 600; margin: 6px 0 4px; }
+  .def { color: var(--muted); font-size: 13px; margin: 0 0 8px; }
+  .ex { font-size: 14px; margin: 6px 0 2px; }
+  .ex-zh { color: var(--muted); font-size: 13px; margin: 0 0 8px; }
+  .meta-line { font-size: 12px; color: var(--muted); border-top: 1px dashed var(--line); padding-top: 8px; margin: 6px 0 0; }
+  .meta-line b { color: var(--text); font-weight: 600; }
+  .sentence-box {
+    background: var(--soft); border-radius: 12px; padding: 16px 18px; margin-bottom: 14px;
+    font-size: 20px; font-weight: 600; color: var(--accent); display: flex;
+    justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;
+  }
+  .kv { margin: 8px 0; font-size: 14px; }
+  .kv b { color: var(--text); }
+  .passage {
+    background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px;
+    padding: 18px 20px; font-size: 16px; line-height: 1.9; margin-bottom: 14px;
+  }
+  .phrases { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .phrase { background: var(--good-soft); color: var(--good); border-radius: 8px; padding: 5px 10px; font-size: 13px; }
+  ol, ul { padding-left: 22px; margin: 8px 0; }
+  li { margin-bottom: 8px; }
+  .quiz { background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin-bottom: 10px; }
+  .quiz p { margin: 0 0 6px; font-weight: 600; }
+  .opts { display: flex; flex-wrap: wrap; gap: 12px; font-size: 14px; }
+  .answers { border-top: 1px solid var(--line); margin-top: 16px; padding-top: 14px; }
+  .answers h3 { font-size: 15px; margin: 0 0 8px; color: var(--good); }
+  .answers ol { margin-bottom: 0; }
+  footer { text-align: center; color: var(--muted); font-size: 12px; margin-top: 26px; }
+  @media (max-width: 560px) { .wrap { padding: 22px 12px 52px; } h1 { font-size: 24px; } .panel { padding: 16px 15px; } }
+</style>
+</head>
+<body data-day="2026-12-31" data-column="英语综合学习" data-topic="爱好">
+<div class="wrap">
+  <span class="eyebrow">每日 07:00 自动更新 · 入门 A1–A2</span>
+  <header>
+    <h1>每日英语 · 2026-12-31</h1>
+    <p class="lead">今日主题：爱好（My Hobbies） · 8 个高频基础词 + 地道表达 + 短文 + 自测</p>
+    <nav class="nav">
+      <a class="btn primary" href="2026-12-31-cards.html">今日单词卡片（点读 / 遗忘曲线） →</a>
+      <a class="btn" href="../index.html">返回栏目首页</a>
+    </nav>
+  </header>
+
+  <section class="panel" id="words">
+    <h2>一、8 词速览</h2>
+    <p class="hint">词汇限定中考 1600 词内；点击小喇叭可听单词或例句发音。</p>
+    <div class="grid">
+      <article class="word-card">
+        <div class="word-top"><span class="word">hobby</span><span class="ipa">/ˈhɒbi/</span><button class="btn small" data-say="hobby">朗读</button></div>
+        <div class="zh"><span class="pos">名词</span>业余爱好</div>
+        <p class="def">学习或工作之余喜欢做的事情。</p>
+        <p class="ex">My hobby is drawing with my sister. <button class="btn small" data-say="My hobby is drawing with my sister.">读整句</button></p>
+        <p class="ex-zh">我的爱好是和姐姐一起画画。</p>
+        <p class="meta-line"><b>常见搭配：</b>my hobby 我的爱好；hobbies 是 hobby 的复数形式</p>
+        <p class="meta-line"><b>词源小提示：</b>过去指一种叫 hobby horse 的小马玩具，后来引申为人们休闲时喜欢的活动。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">swim</span><span class="ipa">/swɪm/</span><button class="btn small" data-say="swim">朗读</button></div>
+        <div class="zh"><span class="pos">动词</span>游泳</div>
+        <p class="def">在水里用身体向前游动。</p>
+        <p class="ex">We swim together after school and walk home. <button class="btn small" data-say="We swim together after school and walk home.">读整句</button></p>
+        <p class="ex-zh">我们放学后一起游泳，然后走路回家。</p>
+        <p class="meta-line"><b>常见搭配：</b>go swimming 去游泳；swim in the pool 在泳池里游泳</p>
+        <p class="meta-line"><b>词源小提示：</b>来自古英语 swimman，与「在水里移动」有关；注意 sw 中的 w 不发音。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">sing</span><span class="ipa">/sɪŋ/</span><button class="btn small" data-say="sing">朗读</button></div>
+        <div class="zh"><span class="pos">动词</span>唱歌</div>
+        <p class="def">用声音唱出歌曲或旋律。</p>
+        <p class="ex">I sing with my sister at home. <button class="btn small" data-say="I sing with my sister at home.">读整句</button></p>
+        <p class="ex-zh">我在家和姐姐一起唱歌。</p>
+        <p class="meta-line"><b>常见搭配：</b>sing a song 唱一首歌；sing together 一起唱歌</p>
+        <p class="meta-line"><b>词源小提示：</b>来自古英语 singan，词尾的 ng 是鼻音，发音时气流从鼻腔通过。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">dance</span><span class="ipa">/dɑːns/</span><button class="btn small" data-say="dance">朗读</button></div>
+        <div class="zh"><span class="pos">动词</span>跳舞</div>
+        <p class="def">身体随着音乐有节奏地动作。</p>
+        <p class="ex">My sister likes to dance at home. <button class="btn small" data-say="My sister likes to dance at home.">读整句</button></p>
+        <p class="ex-zh">我姐姐喜欢在家跳舞。</p>
+        <p class="meta-line"><b>常见搭配：</b>dance to music 随着音乐跳舞；like to dance 喜欢跳舞</p>
+        <p class="meta-line"><b>词源小提示：</b>来自古法语 dancer，与有节奏的身体动作有关；词尾 ce 不单独发音。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">draw</span><span class="ipa">/drɔː/</span><button class="btn small" data-say="draw">朗读</button></div>
+        <div class="zh"><span class="pos">动词</span>画；绘画</div>
+        <p class="def">用笔、铅笔等画出图形或图像。</p>
+        <p class="ex">I draw with my pencil after breakfast. <button class="btn small" data-say="I draw with my pencil after breakfast.">读整句</button></p>
+        <p class="ex-zh">我吃完早饭后用铅笔画画。</p>
+        <p class="meta-line"><b>常见搭配：</b>draw a picture 画一幅画；draw with a pencil 用铅笔画画</p>
+        <p class="meta-line"><b>词源小提示：</b>来自古英语 dragan，原义是「拉、拖」；画线条也含「拉出线条」的意思。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">play</span><span class="ipa">/pleɪ/</span><button class="btn small" data-say="play">朗读</button></div>
+        <div class="zh"><span class="pos">动词</span>玩；参加（球类等活动）；演奏</div>
+        <p class="def">做游戏、进行体育活动，或演奏乐器。</p>
+        <p class="ex">We play together with my brother after school. <button class="btn small" data-say="We play together with my brother after school.">读整句</button></p>
+        <p class="ex-zh">放学后我和哥哥一起玩。</p>
+        <p class="meta-line"><b>常见搭配：</b>play together 一起玩；play chess 下国际象棋；play football 踢足球</p>
+        <p class="meta-line"><b>词源小提示：</b>来自古英语 plegan，很早就同时用于游戏、音乐和体育活动。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">chess</span><span class="ipa">/tʃes/</span><button class="btn small" data-say="chess">朗读</button></div>
+        <div class="zh"><span class="pos">名词</span>国际象棋</div>
+        <p class="def">两人在棋盘上移动棋子进行的一种棋类游戏。</p>
+        <p class="ex">I play chess with my brother after lunch. <button class="btn small" data-say="I play chess with my brother after lunch.">读整句</button></p>
+        <p class="ex-zh">午饭后我和哥哥一起下国际象棋。</p>
+        <p class="meta-line"><b>常见搭配：</b>play chess 下国际象棋；chess board 棋盘</p>
+        <p class="meta-line"><b>词源小提示：</b>词源可追到波斯语「国王」，经阿拉伯语、拉丁语和法语传入英语；ch 发 /tʃ/。</p>
+      </article>
+      <article class="word-card">
+        <div class="word-top"><span class="word">enjoy</span><span class="ipa">/ɪnˈdʒɔɪ/</span><button class="btn small" data-say="enjoy">朗读</button></div>
+        <div class="zh"><span class="pos">动词</span>享受；喜欢</div>
+        <p class="def">从某种活动或事物中得到快乐。</p>
+        <p class="ex">I enjoy my hobby at home with my sister. <button class="btn small" data-say="I enjoy my hobby at home with my sister.">读整句</button></p>
+        <p class="ex-zh">我在家和姐姐一起享受我的爱好。</p>
+        <p class="meta-line"><b>常见搭配：</b>enjoy my hobby 喜欢我的爱好；enjoy doing something 喜欢做某事</p>
+        <p class="meta-line"><b>词源小提示：</b>由表示「使」的前缀 en- 和表示「快乐」的 joy 构成，字面有「使人快乐」的意思。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="panel" id="daily-sentence">
+    <h2>二、每日一句</h2>
+    <p class="hint">想邀请家人或同学一起下棋时，最自然、礼貌的一句。</p>
+    <div class="sentence-box">
+      <span>Would you like to play chess with me?</span>
+      <button class="btn small" data-say="Would you like to play chess with me?">朗读整句</button>
+    </div>
+    <p class="kv"><b>中文翻译：</b>你愿意和我一起下国际象棋吗？</p>
+    <p class="kv"><b>语法结构拆解（中文）：</b>Would you like to...? 是礼貌邀请的常用句型，意思是「你愿意……吗？」；would 在这里不表示过去，而是让语气更委婉。like 后面接动词不定式 to do，所以要说 like to play，而不是 like play。play chess 是固定搭配，表示「下国际象棋」，棋类名称前一般不加冠词；with me 表示「和我一起」，说明邀请的对象。</p>
+    <p class="kv"><b>使用场景与语气：</b>适合课后、午饭后或周末在家时，邀请同学、朋友或家人一起活动。语气礼貌、友好、不生硬，比直接说 Play chess with me 更委婉。接受邀请时可以回答 Yes, I'd love to.（是的，我很乐意。）；如果不想去，可以说 Sorry, I can't.（抱歉，我不行。）。朗读时 would 和 like 可以连读，句尾语调轻轻上扬。</p>
+  </section>
+
+  <section class="panel" id="passage">
+    <h2>三、短文阅读 · My Hobbies</h2>
+    <p class="hint">72 词 · 8 句 · 平均句长约 9.0 词 · 实词均为已学词或今日新词（含其词形变化）</p>
+    <div class="passage" id="passageText">My hobby is drawing, and I draw after breakfast. My sister likes singing, and we sing together. We swim together after school and walk home. My brother plays chess with me after lunch. We often dance at home, and we are very happy. I enjoy my hobby at home with my sister. I love my books, and I am happy at home. I love my hobbies, and I am very happy today. <button class="btn small" data-say="My hobby is drawing, and I draw after breakfast. My sister likes singing, and we sing together. We swim together after school and walk home. My brother plays chess with me after lunch. We often dance at home, and we are very happy. I enjoy my hobby at home with my sister. I love my books, and I am happy at home. I love my hobbies, and I am very happy today.">朗读短文</button></div>
+    <p class="kv"><b>中文大意：</b>「我」喜欢画画，早饭后画画；姐姐喜欢唱歌，「我们」一起唱。放学后「我们」一起游泳，再走路回家；午饭后和哥哥下国际象棋。「我们」还在家跳舞，感到很开心。「我」喜欢自己的爱好，也喜欢在家看书。短文用一天里的几个片段，说明爱好给生活带来快乐。</p>
+    <p class="kv"><b>3 个重点短语：</b></p>
+    <div class="phrases">
+      <span class="phrase">after breakfast · 早饭后</span>
+      <span class="phrase">after school · 放学后</span>
+      <span class="phrase">play chess · 下国际象棋</span>
+    </div>
+  </section>
+
+  <section class="panel" id="study-tips">
+    <h2>四、5 分钟学习建议</h2>
+    <ul>
+      <li><b>第 1 分钟 · 听音跟读：</b>打开「今日单词卡片」，逐个听 hobby / swim / sing / dance / draw / play / chess / enjoy 并跟读两遍；注意 swim 中的 w 不发音，sing 词尾是后鼻音 /ŋ/，chess 的 ch 读 /tʃ/，enjoy 的重音在第二音节。</li>
+      <li><b>第 2 分钟 · 朗读短文：</b>先听一遍完整短文，再自己朗读两遍；按「画画—唱歌—游泳—下棋—跳舞—享受爱好」的顺序想画面，重点读顺 after breakfast、after school、play chess 三个短语。</li>
+      <li><b>第 3 分钟 · 句型替换：</b>跟着每日一句练 Would you like to...?，把 play chess 换成 sing / dance / draw，说出自己的邀请句；注意 like 后接 to do，play 与棋类名词之间不加冠词。</li>
+      <li><b>第 4–5 分钟 · 自测与复习：</b>遮住词义，用 hobby / swim / sing / dance / draw / play / chess / enjoy 各说一句自己的话；再在卡片页按真实感觉选择「忘记 / 模糊 / 记住」。顺带复习 breakfast / pencil / brother / sister / lunch，把「早饭后画画、午饭后和哥哥下棋」连起来说一遍。</li>
+    </ul>
+  </section>
+
+  <section class="panel" id="quiz">
+    <h2>五、自测小题（3 题）</h2>
+    <p class="hint">先独立完成，再对照材料末尾的答案；题目穿插了前几天学过的词。</p>
+    <div class="quiz">
+      <p>1. 选词填空：My ______ is drawing with my sister.</p>
+      <div class="opts"><span>A. hobby</span><span>B. breakfast</span><span>C. classroom</span></div>
+    </div>
+    <div class="quiz">
+      <p>2. 根据句意和中文提示补全单词：My brother plays ______ with me after lunch.（国际象棋）（____________）</p>
+    </div>
+    <div class="quiz">
+      <p>3. 短语汉译英：「和妹妹一起唱歌」→ ____________________</p>
+    </div>
+    <div class="answers">
+      <h3>自测答案（材料末尾）</h3>
+      <ol>
+        <li><b>A. hobby</b> —— My hobby is drawing... 意为「我的爱好是画画……」；breakfast（早餐，第 1 天已学词）和 classroom（教室，第 3 天已学词）放在这里都不合句意。</li>
+        <li><b>chess；国际象棋</b> —— play chess 是固定搭配，意为「下国际象棋」；brother（哥哥 / 弟弟）和 lunch（午餐）都是前两天已学词。注意 chess 中的 ch 发 /tʃ/。</li>
+        <li><b>sing with my sister</b> —— sing 表示「唱歌」，with my sister 表示「和妹妹一起」。可以组成句子 I sing with my sister at home.（我在家和妹妹一起唱歌。）；sister 和 together 都是第 2 天已学词。</li>
+      </ol>
+    </div>
+  </section>
+
+  <footer>
+    <p>词汇限定中考 1600 词内 · 入门 A1–A2 · 自包含页面，无外部依赖</p>
+    <p><a href="2026-12-31-cards.html">今日单词卡片</a> · <a href="../index.html">英语综合学习栏目首页</a></p>
+  </footer>
+</div>
+<script>
+function speak(text) {
+  if (!("speechSynthesis" in window)) return;
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = "en-US";
+  u.rate = 0.85;
+  window.speechSynthesis.speak(u);
+}
+document.addEventListener("click", function (e) {
+  const btn = e.target.closest("[data-say]");
+  if (btn) speak(btn.getAttribute("data-say"));
+});
+</script>
+</body>
+</html>
