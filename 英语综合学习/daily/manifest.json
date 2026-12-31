@@ -117,5 +117,22 @@
       "chess",
       "enjoy"
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "title": "每日英语 · 2027-01-01",
+    "summary": "购物：认识商店、价格与付款，学会礼貌问价「How much is this bag?」",
+    "page": "2027-01-01.html",
+    "cards": "2027-01-01-cards.html",
+    "words": [
+      "shop",
+      "buy",
+      "money",
+      "price",
+      "cheap",
+      "bag",
+      "clothes",
+      "pay"
+    ]
   }
 ]
