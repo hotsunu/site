@@ -134,5 +134,22 @@
       "clothes",
       "pay"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "title": "每日英语 · 2027-01-02",
+    "summary": "节日：认识新年聚会、贺卡与礼物，学会送祝福「I wish you a happy New Year!」",
+    "page": "2027-01-02.html",
+    "cards": "2027-01-02-cards.html",
+    "words": [
+      "festival",
+      "party",
+      "gift",
+      "card",
+      "cake",
+      "invite",
+      "wish",
+      "celebrate"
+    ]
   }
 ]
